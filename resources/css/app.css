@@ -1,0 +1,33 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../../resources/views/**/*.blade.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+
+    /* Karcher exact yellow / black palette. */
+    --color-brand-50: #fffbe6;
+    --color-brand-100: #fff6b8;
+    --color-brand-200: #ffef85;
+    --color-brand-300: #ffe852;
+    --color-brand-400: #ffd500;
+    --color-brand-500: #e0bb00;
+    --color-brand-600: #8a6d00;
+    --color-brand-700: #6f5700;
+    --color-brand-800: #544200;
+    --color-brand-900: #3a2e00;
+    --color-brand-950: #241c00;
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+
+    body {
+        text-rendering: optimizeLegibility;
+    }
+}
